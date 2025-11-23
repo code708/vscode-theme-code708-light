@@ -1,0 +1,21 @@
+{
+  "name": "vscode-theme-light",
+  "displayName": "Cloudy Light Theme",
+  "description": "A light theme with a slightly warm tone, soft contrast and mild brightness",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Cloudy Light",
+        "uiTheme": "vs",
+        "path": "./src/cloudy-light-theme.json"
+      }
+    ]
+  }
+}
